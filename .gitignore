@@ -247,3 +247,12 @@ nginx/
 # Local development
 .local/
 local_settings.py
+
+# ngrok (if installed locally in project)
+ngrok
+ngrok.log
+*.ngrok.yml
+
+# CROPSENSUS specific scripts (keep, but ignore logs/outputs)
+*.log
+*.out
